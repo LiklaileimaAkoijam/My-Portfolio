@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="icon" href="https://media.istockphoto.com/id/1138642966/photo/button-contact-us-3d-illustration.webp?a=1&b=1&s=612x612&w=0&k=20&c=bEofsjKr1EOS9fcwBqN-O6cFLJwkwfkSYE0p27QOoo4=">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        
+        body{
+            margin: 0;
+            font-family: sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            text-align: center;
+            background: url("https://images.unsplash.com/photo-1667596023184-79b24a3e5a23?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGZvciUyMGNvbnRhY3QlMjBtZSUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D");
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .contact-section{
+            padding: 50px 20px;
+            max-width: 600px;
+            margin: auto;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            margin-top: 50px;
+        }
+        input,textarea{
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: none;
+            font-size: 1rem;
+        }
+        button{
+            padding: 10px 20px;
+            border: none;
+            background-color: #ffffff;
+            color: #000;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s ease,background-color 0.3s ease;
+        }
+        button:hover{
+            background-color: #a96464;
+            transform: scale(1.05);
+        }
+        footer{
+            background-color: rgb(199, 184, 184);
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #070707;
+            text-align: center;
+        }
+        footer a{
+            margin: 7px;
+        }
+        nav {
+           
+            background-color: rgba(0, 0, 0, 0.8);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            padding: 20px ;
+             position: sticky;
+            top: 0;
+            z-index: 1000;            
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 1rem;
+            transition: color 0.3s ease,transform 0.3s ease;
+        }
+        nav a:hover{
+            color: #3b12c2;
+            transform: scale(1.05)
+        }
+        
+        @media (max-width:768px){
+            .contact-section{
+                padding: 20px 10px;
+
+            }
+            header{
+                flex-direction: column;
+                text-align: center;
+            }
+            nav{
+                margin-top: 10px;
+            }
+
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+    <nav>
+        <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+    </header>
+    <div class="contact-section">
+        <h2>Contact Me</h2>
+        <form >
+            <input type="text" placeholder="Enter Your Name" required> <br>
+            <input type="text" placeholder="example-tomba123@gmail.com" required><br>
+            <textarea rows="5" placeholder="Your Message" required></textarea><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <footer>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              <p>Copyright &copy 2025 Liklaileima Akoijam | Portfolio designed with love</p>
+                </footer>
+    
+</body>
+</html>
